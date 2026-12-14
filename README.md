@@ -1,16 +1,18 @@
 # Pause TeeVee — pausetv.app
 
-The public landing page for **Pause TeeVee**, a polished player for the streaming service a user already has. This site is a standalone Next.js project and does not modify the sibling `teevee-app` application.
+The public landing page for **Pause TeeVee**, a media player for the M3U playlist or Xtream Codes source a user already has (positioned like VLC or Infuse, matching the App Store listing). This site is a standalone Next.js project and does not modify the sibling `teevee-app` application.
 
 ## Product positioning
 
-Pause TeeVee lets users connect an Xtream Codes account or M3U playlist from a service they are authorized to access, then browse and watch their live TV, movies, and series.
+Pause TeeVee lets users connect their own legally obtained M3U playlist or Xtream Codes source, then browse and play it.
 
-Pause TeeVee is a player only. It does not provide, sell, host, or bundle channels or content.
+Copy rule: describe it as a media player. Don't say "live TV", "IPTV", or "streaming service" in marketing copy; say "your M3U playlist or Xtream Codes source" instead, the same way the App Store listing does.
+
+Pause TeeVee is a media player only. It does not provide, sell, host, or bundle channels or content.
 
 Verified product functionality represented on the site:
 
-- Live TV with a program guide (EPG), channel numbering, hide/reorder, custom XMLTV guide source
+- Program guide (EPG), channel numbering, hide/reorder, custom XMLTV guide source
 - Multi-view: 2 channels (Plus) or 4 channels (Pro) on Apple TV, Fire TV and iPhone
 - Movies and series from the user’s connected service
 - Continue Watching, favorites, and search; cloud sync across devices (Sync plan and up)
@@ -41,7 +43,7 @@ feature list changes in the app, change it there too.
 | --- | --- |
 | iPhone / iPad | [App Store](https://apps.apple.com/us/app/pause-teevee/id6777469362) |
 | Apple TV | Uses the same Pause TeeVee App Store record |
-| Amazon Fire TV | Sideload via Downloader code `2552539` or the direct APK link configured in `lib/constants.ts` (`FIRE_TV_VERSION` + `AMAZON_SIDELOAD_APK_LINK`, currently v1.2.1 / vc106) |
+| Amazon Fire TV | Sideload via Downloader code `7075483` (`AFTV_CODE`) or the direct APK link configured in `lib/constants.ts` (`FIRE_TV_VERSION` + `AMAZON_SIDELOAD_APK_LINK`, currently v1.3.0 / vc107) |
 
 ## Run locally
 

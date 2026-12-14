@@ -11,9 +11,9 @@ export const LINKS = {
   iphone: IPHONE_APP_LINK,
   appleTv: APPLE_TV_APP_LINK,
   fireTvApk: AMAZON_SIDELOAD_APK_LINK,
-  privacy: 'https://rad-medovik-d72bb2.netlify.app/privacy.html',
-  terms: 'https://rad-medovik-d72bb2.netlify.app/terms.html',
-  support: 'https://rad-medovik-d72bb2.netlify.app/support.html',
+  privacy: 'https://marshalltechllc.com/privacy',
+  terms: 'https://marshalltechllc.com/terms',
+  support: 'https://marshalltechllc.com/support',
 } as const
 
 /**
@@ -37,7 +37,7 @@ export const PLANS: Plan[] = [
     name: 'Free',
     tagline: 'Basic streaming and parental controls on one device.',
     monthly: '$0',
-    features: ['1 account', '1 device', '1 provider', 'Live TV, movies and series', 'Continue Watching, favorites and search', 'Advanced parental controls'],
+    features: ['1 account', '1 device', '1 provider', 'Channels, movies and series', 'Continue Watching, favorites and search', 'Advanced parental controls'],
   },
   {
     id: 'sync',
