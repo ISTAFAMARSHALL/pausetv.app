@@ -43,7 +43,7 @@ feature list changes in the app, change it there too.
 | --- | --- |
 | iPhone / iPad | [App Store](https://apps.apple.com/us/app/pause-teevee/id6777469362) |
 | Apple TV | Uses the same Pause TeeVee App Store record |
-| Amazon Fire TV | Sideload via Downloader code `7075483` (`AFTV_CODE`) or the direct APK link configured in `lib/constants.ts` (`FIRE_TV_VERSION` + `AMAZON_SIDELOAD_APK_LINK`, currently v1.3.0 / vc107) |
+| Amazon Fire TV | Sideload via Downloader code `9157838` (`AFTV_CODE`) or `pausetv.app/firetv`, which redirects to the current APK (`FIRE_TV_VERSION` + `FIRE_TV_APK_URL` in `lib/constants.ts`) |
 
 ## Run locally
 
@@ -84,5 +84,5 @@ The site uses the approved Pause TeeVee native app icon and a Knicks Blue / Knic
 
 1. Point `www.pausetv.app` to the host serving this project.
 2. Confirm the current App Store record continues to include the intended Apple TV version.
-3. Update `FIRE_TV_VERSION` and the APK URL in `lib/constants.ts` when a new Fire TV release is published, and re-point the Downloader code at the new APK.
+3. Update `FIRE_TV_VERSION` and `FIRE_TV_APK_URL` in `lib/constants.ts` when a new Fire TV release is published. The Downloader code points at `pausetv.app/firetv`, so it never needs changing.
 4. Confirm the linked privacy policy, terms, and support pages remain current.

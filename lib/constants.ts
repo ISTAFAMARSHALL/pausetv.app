@@ -2,10 +2,14 @@
 export const IPHONE_APP_LINK = 'https://apps.apple.com/us/app/pause-teevee/id6777469362'
 // This is the same App Store record; Apple presents the supported platform version.
 export const APPLE_TV_APP_LINK = IPHONE_APP_LINK
-// Latest Fire TV release on github.com/ISTAFAMARSHALL/teevee-firetv-releases. Update both lines together.
-export const FIRE_TV_VERSION = '1.3.0'
-export const AMAZON_SIDELOAD_APK_LINK = 'https://github.com/ISTAFAMARSHALL/teevee-firetv-releases/releases/latest/download/TeeVee-firetv-1.3.0-vc107.apk'
-export const AFTV_CODE = '7075483'
+// Latest Fire TV release on github.com/ISTAFAMARSHALL/teevee-firetv-releases. Update both lines together on every release.
+export const FIRE_TV_VERSION = '1.3.1'
+export const FIRE_TV_APK_URL = 'https://github.com/ISTAFAMARSHALL/teevee-firetv-releases/releases/download/firetv-v1.3.0-vc108/TeeVee-firetv-1.3.1-vc108.apk'
+// Permanent address that redirects to FIRE_TV_APK_URL (next.config.ts). The download buttons and the Downloader
+// code both use it, so neither changes with a release. Never remove or rename it: the code is already in use.
+export const FIRE_TV_PATH = '/firetv'
+export const AMAZON_SIDELOAD_APK_LINK = `https://pausetv.app${FIRE_TV_PATH}`
+export const AFTV_CODE = '9157838'
 
 export const LINKS = {
   iphone: IPHONE_APP_LINK,
